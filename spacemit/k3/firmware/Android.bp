@@ -28,3 +28,17 @@ prebuilt_firmware {
     src: "rtl_bt/rtl8852bu_config.bin",
     sub_dir: "rtl_bt",
 }
+
+prebuilt_firmware {
+    name: "iwlwifi-ty-a0-gf-a0-89.ucode",
+    vendor: true,
+    src: "iwlwifi/iwlwifi-ty-a0-gf-a0-89.ucode",
+    sub_dir: "iwlwifi",
+}
+
+prebuilt_firmware {
+    name: "iwlwifi-ty-a0-gf-a0.pnvm",
+    vendor: true,
+    src: "iwlwifi/iwlwifi-ty-a0-gf-a0.pnvm",
+    sub_dir: "iwlwifi",
+}

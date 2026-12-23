@@ -22,3 +22,8 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     rtl8852bu_fw.bin \
     rtl8852bu_config.bin
+
+# Intel AX210 (8086:2725) Wi-Fi 6E firmware for the M.2 PCIe card
+PRODUCT_PACKAGES += \
+    iwlwifi-ty-a0-gf-a0-89.ucode \
+    iwlwifi-ty-a0-gf-a0.pnvm
