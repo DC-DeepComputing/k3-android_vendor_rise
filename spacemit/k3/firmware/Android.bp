@@ -29,16 +29,16 @@ prebuilt_firmware {
     sub_dir: "rtl_bt",
 }
 
+// iwlwifi requests bare filenames with firmware_class.path=/vendor/firmware, so
+// these must land directly in /vendor/firmware/ (no sub_dir).
 prebuilt_firmware {
     name: "iwlwifi-ty-a0-gf-a0-89.ucode",
     vendor: true,
     src: "iwlwifi/iwlwifi-ty-a0-gf-a0-89.ucode",
-    sub_dir: "iwlwifi",
 }
 
 prebuilt_firmware {
     name: "iwlwifi-ty-a0-gf-a0.pnvm",
     vendor: true,
     src: "iwlwifi/iwlwifi-ty-a0-gf-a0.pnvm",
-    sub_dir: "iwlwifi",
 }
