@@ -42,3 +42,11 @@ prebuilt_firmware {
     vendor: true,
     src: "iwlwifi/iwlwifi-ty-a0-gf-a0.pnvm",
 }
+
+// Intel AX200 (8086:2723); iwlwifi requests iwlwifi-cc-a0-77.ucode from
+// /vendor/firmware too, so keep it at the firmware root as well.
+prebuilt_firmware {
+    name: "iwlwifi-cc-a0-77.ucode",
+    vendor: true,
+    src: "iwlwifi/iwlwifi-cc-a0-77.ucode",
+}

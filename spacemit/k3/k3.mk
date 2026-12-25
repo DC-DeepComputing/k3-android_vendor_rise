@@ -27,3 +27,13 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     iwlwifi-ty-a0-gf-a0-89.ucode \
     iwlwifi-ty-a0-gf-a0.pnvm
+
+# Intel AX200 (8086:2723) Wi-Fi 6 firmware
+PRODUCT_PACKAGES += \
+    iwlwifi-cc-a0-77.ucode
+
+# MediaTek MT7922 (MT7921E) and MT7925E Wi-Fi firmware come from the
+# AOSP linux-firmware prebuilts (mediatek/... install paths).
+PRODUCT_PACKAGES += \
+    linux_firmware_mt7922 \
+    linux_firmware_mt7925
